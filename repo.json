@@ -10,7 +10,7 @@
    "description": "Возвращает Центру управления iOS 26/27 внешний вид iOS 18: матовые модули, glassmorphic blur, настройки тинтов и непрозрачности. Убирает Liquid Glass (Liquid Glass → матовое стекло iOS 18). Всё включается и выключается без перезагрузки.",
    "section": "Control Center",
    "file": "packages/com.crux.cc18-2.0.0.json",
-   "sha256": "82b90b7f029e9fb42f18b95d46bffa3f7cab41e4253636644fbe5d32105db703",
+   "sha256": "b927290b1b713d32063611cb017db6f6ead5d5de264d990b1ad6bd61924fedac",
    "icon": "icons/com.crux.cc18.png"
   }
  ],
