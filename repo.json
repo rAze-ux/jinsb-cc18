@@ -5,12 +5,12 @@
   {
    "id": "com.crux.cc18",
    "name": "CC18 — Центр управления в стиле iOS 18",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "author": "Crux",
    "description": "Возвращает Центру управления iOS 26/27 внешний вид iOS 18: матовые модули с непрерывным скруглением, тонкая рамка, круглые кнопки-переключатели и капсульные ползунки. Стекло Liquid Glass (CCUIControlHostView / BlurPocket / MTMaterial) заменяется матовыми заливками и материалом iOS 18. Есть встроенная диагностическая панель для новых версий iOS. Всё включается и выключается без перезагрузки; после респринга система возвращается к оригиналу.",
    "section": "Control Center",
-   "file": "packages/com.crux.cc18-1.1.0.json",
-   "sha256": "604678aa1eba16c6c4beb29ead2c4a353d3382849a82c76d17f653b3b588e4e1",
+   "file": "packages/com.crux.cc18-1.2.0.json",
+   "sha256": "3b82162542409230240679ad4ea3508b38c1ea68b920fa8f3b334bbfd43d4b09",
    "icon": "icons/com.crux.cc18.png"
   }
  ],
