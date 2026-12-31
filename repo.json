@@ -1,0 +1,18 @@
+{
+ "name": "CC18 Source",
+ "description": "CC18 — Центр управления iOS 27 в стиле iOS 18 для jinsb.",
+ "packages": [
+  {
+   "id": "com.crux.cc18",
+   "name": "CC18 — Центр управления в стиле iOS 18",
+   "version": "1.0.0",
+   "author": "Crux",
+   "description": "Возвращает Центру управления iOS 27 внешний вид iOS 18: матовые модули с непрерывным скруглением, тонкая рамка, круглые кнопки-переключатели и капсульные ползунки. Стекло Liquid Glass заменяется материалом iOS 18. Всё включается и выключается без перезагрузки; после респринга система возвращается к оригиналу.",
+   "section": "Control Center",
+   "file": "packages/com.crux.cc18-1.0.0.json",
+   "sha256": "3bc24712dd50cd7157193579ab1a9af13efdcbc257db6c8fb6b4829cf87c1399",
+   "icon": "icons/com.crux.cc18.png"
+  }
+ ],
+ "icon": "icon.png"
+}
