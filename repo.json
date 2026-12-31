@@ -1,16 +1,16 @@
 {
  "name": "CC18 Source",
- "description": "CC18 — Центр управления iOS 27 в стиле iOS 18 для jinsb.",
+ "description": "CC18 v2.0 — Центр управления iOS 26/27 в стиле iOS 18 с glassmorphic blur для jinsb.",
  "packages": [
   {
    "id": "com.crux.cc18",
-   "name": "CC18 — Центр управления в стиле iOS 18",
-   "version": "1.4.0",
+   "name": "CC18 — iOS 18 Control Center (Glassmorphic)",
+   "version": "2.0.0",
    "author": "Crux",
-   "description": "Возвращает Центру управления iOS 26/27 внешний вид iOS 18: матовые модули с непрерывным скруглением, тонкая рамка, круглые кнопки-переключатели и капсульные ползунки. Стекло Liquid Glass (CCUIControlHostView / BlurPocket / MTMaterial) заменяется матовыми заливками и материалом iOS 18. Есть встроенная диагностическая панель для новых версий iOS. Всё включается и выключается без перезагрузки; после респринга система возвращается к оригиналу.",
+   "description": "Возвращает Центру управления iOS 26/27 внешний вид iOS 18: матовые модули, glassmorphic blur, настройки тинтов и непрозрачности. Убирает Liquid Glass (Liquid Glass → матовое стекло iOS 18). Всё включается и выключается без перезагрузки.",
    "section": "Control Center",
-   "file": "packages/com.crux.cc18-1.4.0.json",
-   "sha256": "e9c0e414e424acc3fcd99416fe105e4db50564e4bc7b4e95d01812a6cfb8bc21",
+   "file": "packages/com.crux.cc18-2.0.0.json",
+   "sha256": "82b90b7f029e9fb42f18b95d46bffa3f7cab41e4253636644fbe5d32105db703",
    "icon": "icons/com.crux.cc18.png"
   }
  ],
